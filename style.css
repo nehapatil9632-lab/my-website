@@ -1,0 +1,257 @@
+
+
+/* OUR LITTLE LOVE WEBSITE 🎀 */
+
+body {
+    background-color: #ffe4ec;
+    font-family: Georgia, serif;
+    text-align: center;
+    padding: 60px 20px;
+    margin: 0;
+}
+
+/* Main heading */
+
+h1 {
+    color: #e75480;
+    font-size: 42px;
+}
+
+/* Cute message */
+
+p {
+    color: #8b4562;
+    font-size: 20px;
+}
+
+.love-card {
+    background-color: white;
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 40px 25px;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(231, 84, 128, 0.2);
+}
+
+button {
+    background-color: #e75480;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+/* Hide screens until we need them */
+
+.hidden {
+    display: none;
+}
+
+/* Cute buttons */
+
+button {
+    background-color: #e75480;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    margin: 8px 4px;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #d6336c;
+    transform: scale(1.05);
+}
+
+/* Photo on second page */
+
+#page2 img {
+    width: 80%;
+    max-width: 300px;
+    border-radius: 20px;
+    margin: 20px auto;
+    display: block;
+}
+
+/* OUR PERSONAL APOLOGY LETTER */
+
+.apology-letter {
+    background-color: #fff0f5;
+    color: #87465f;
+    padding: 28px;
+    border-radius: 20px;
+    text-align: left;
+    font-size: 18px;
+    line-height: 1.9;
+    box-shadow: 0 5px 20px rgba(231, 84, 128, 0.12);
+    border: 1px solid #ffd1df;
+    margin-top: 25px;
+}
+
+/* Make the second page pretty */
+
+#page2 {
+    max-width: 650px;
+    width: 90%;
+    margin: 30px auto;
+    box-sizing: border-box;
+}
+
+#page2 h1 {
+    font-size: 34px;
+}
+
+#page2 h2 {
+    color: #e75480;
+    font-size: 25px;
+}
+
+/* Cute photo frame */
+
+#page2 img {
+    width: 80%;
+    max-width: 300px;
+    border: 9px solid white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+/* ===== ELEGANT LOVE LETTER ===== */
+
+#page2 {
+    width: 90%;
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 40px 30px;
+    box-sizing: border-box;
+
+    background: #fffdfb;
+    border: 1px solid #f2d5dc;
+    border-radius: 8px;
+
+    box-shadow:
+        0 10px 35px rgba(160, 100, 115, 0.12);
+}
+
+/* Main heading */
+
+#page2 h1 {
+    color: #b76e79;
+    font-family: Georgia, serif;
+    font-size: 34px;
+    line-height: 1.4;
+    margin-bottom: 25px;
+}
+
+/* Photo frame */
+
+#page2 img {
+    display: block;
+    width: 75%;
+    max-width: 280px;
+    height: auto;
+    margin: 25px auto;
+
+    padding: 8px;
+    background: white;
+    border: 1px solid #efd3d9;
+
+    box-shadow: 0 6px 20px rgba(150, 90, 105, 0.12);
+}
+
+/* Favourite person heading */
+
+#page2 h2 {
+    color: #b76e79;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    margin-top: 30px;
+}
+
+/* Your personal apology */
+
+.apology-letter {
+    background: #fbf2f0;
+    color: #685157;
+
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 2;
+
+    text-align: left;
+
+    padding: 30px;
+    margin-top: 25px;
+
+    border-left: 3px solid #d9a1a9;
+    border-radius: 4px;
+}
+
+/* Make it fit smaller screens */
+
+@media (max-width: 600px) {
+    #page2 {
+        padding: 25px 18px;
+        width: 94%;
+    }
+
+    #page2 h1 {
+        font-size: 27px;
+    }
+
+    .apology-letter {
+        font-size: 15px;
+        padding: 20px;
+    }
+}
+
+/* FORGIVENESS GAME PAGES */
+
+#page3, #page4, #page5,
+#page6, #page7, #page8, #page9 {
+
+    max-width: 550px;
+    width: 90%;
+    margin: 40px auto;
+    padding: 35px 25px;
+    box-sizing: border-box;
+
+    background: #fffdfb;
+    border: 1px solid #f2d5dc;
+    border-radius: 15px;
+
+    box-shadow: 0 10px 35px
+    rgba(160, 100, 115, 0.12);
+
+}
+
+.little-cat {
+
+    display: block;
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    margin: 25px auto;
+
+}
+
+#page3 h1, #page4 h1, #page5 h1,
+#page6 h1, #page7 h1, #page8 h1,
+#page9 h1 {
+
+    color: #b76e79;
+
+}
+
+#page3 h2, #page4 h2, #page5 h2,
+#page6 h2, #page7 h2, #page8 h2,
+#page9 h2 {
+
+    color: #b76e79;
+
+}

@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For My Love 💗</title>
+<link rel="stylesheet" href="style.css">    
+</head>
+
+
+<body>
+
+    <!-- FIRST SCREEN -->
+    <div class="love-card" id="page1">
+
+        <h1>Hiiii, my love! 💗</h1>
+
+        <p>Will you give me a little smile first? 🥺</p>
+
+        <button onclick="sayYes()">
+            Of course! 💕
+        </button>
+
+        <button onclick="sayNo()">
+            Noo 🥺
+        </button>
+
+        <p id="please"></p>
+
+    </div>
+
+
+    <!-- HAPPY SCREEN -->
+    <div class="love-card hidden" id="happy">
+
+        <h1>YAYYYYY!! 💗</h1>
+
+        <p>I LOVE YOU SO MUCH! 🥹💕</p>
+
+        <button onclick="nextPage()">
+            Lets gooo 💌
+        </button>
+
+    </div>
+
+
+    <!-- SECOND PAGE -->
+    <div class="love-card hidden" id="page2">
+
+        <h1>A little something for you 💗</h1>
+
+        <img src="us.jpeg" alt="My favourite person">
+
+        <h2>My favourite person 🥺</h2>
+
+        <p class="apology-letter">
+            Hey baby , ik I have hurt you a lot and you must have cried. I am very sorry for
+            hurting you and I am sorry I was not there for wiping your tears , i am very sorry for
+            hiding such big thing from you . I apologise for everything ,I love you so much that it
+            hurts me thinking that I have hurt you . I am sorry please forgive me, I will put every
+            efforts to rebuild your trust to fix my mistake and repair every crack i created. I love
+             you with my whole heart, I was really
+            scared of losing you , i was a confused girl not knowing how i should save my relationship
+            while being honest . I am sorry it took so much time but my every emotion, ever feeling
+            every "I love you", every "I miss you" , everything was real and genuine.
+            please give me a chance to prove myself and forgive me. I am sorry❤️🥺
+            
+        </p>
+<button onclick="openForgivenessPage()">
+    One more thing... 💌
+</button>
+    </div>
+
+<!-- THIRD PAGE: THE FORGIVENESS QUESTION -->
+
+
+<!-- FORGIVENESS QUESTION -->
+
+
+<!-- PAGE 3: FIRST QUESTION -->
+
+<div class="love-card hidden" id="page3">
+
+    <h1>So, will you forgive me? 🥺</h1>
+
+    <img src="cat.jpg" class="little-cat" alt="Pleading kitty">
+
+    <button onclick="showHappy()">Yesss, I forgive you babe 💗</button>
+
+    <button onclick="showToffee()">Nooo, you are very bad</button>
+
+</div>
+
+
+<!-- PAGE 4: TOFFEES -->
+
+<div class="love-card hidden" id="page4">
+
+    <h1>PLEASE FORGIVE ME! 🥺</h1>
+
+    <img src="cat.toffees.png" class="little-cat"
+         alt="Cat with toffees">
+
+    <h2>I'll give you toffees too! 🍬</h2>
+
+    <p>Now will you forgive me, baby? 🥹</p>
+
+    <button onclick="showHappy()">Uhm okay, you are forgiven 💗</button>
+
+    <button onclick="showMomos()">Nooo, your toffees can't buy my forgiveness</button>
+
+</div>
+
+
+<!-- PAGE 5: MOMOS -->
+
+<div class="love-card hidden" id="page5">
+
+    <h1>OKAY FINE, MOMOS TOO! 🥟</h1>
+
+    <img src="cat.momo.jpg" class="little-cat"
+         alt="Cat with momos">
+
+    <h2>I'll give you MOMOS also! 🥺</h2>
+
+    <p>Now please forgive me? 💗</p>
+
+    <button onclick="showHappy()">Okay now it's okay 💕</button>
+
+    <button onclick="showCycle()">STILL NOOO, i don't want momo</button>
+
+</div>
+
+
+<!-- PAGE 6: CAT GOING ON CYCLE -->
+
+<div class="love-card hidden" id="page6">
+
+    <h1>REALLY? AGAIN NO? 😭</h1>
+
+    <img src="cat.bye.jpg" class="little-cat"
+         alt="Cat riding a bicycle">
+
+    <h2>OKAY FINE, I'M GOING! 🚲</h2>
+
+    <button onclick="showHappy()">
+        Fine, I forgive you 💗
+    </button>
+
+    <button onclick="showPleading()">
+        Okay byee 👋
+    </button>
+
+</div>
+
+
+<!-- PAGE 7: ONE LAST PLEA -->
+
+<div class="love-card hidden" id="page7">
+
+    <h1>PLEASEEEE FORGIVE ME NOWWW! 😭</h1>
+
+    <img src="cat.jpg" class="little-cat"
+         alt="Pleading kitty">
+
+    <h2>Now yesss? 🥺</h2>
+
+    <button onclick="showHappy()">
+        Yesss, I forgive you 💗
+    </button>
+
+    <button onclick="showWaiting()">
+        I said no
+    </button>
+
+</div>
+
+
+<!-- PAGE 8: FINAL WAITING PAGE -->
+
+<div class="love-card hidden" id="page8">
+
+    <h1>Okay baby... 🤍</h1>
+
+    <img src="us2.jpeg" class="little-cat"
+         alt="Little kitty">
+
+    <h2>I will wait till you forgive me. 🥺</h2>
+
+    <p>I love you. Take your time. 💗</p>
+
+</div>
+
+
+<!-- HAPPY ENDING: ONLY WHEN HE SAYS YES -->
+
+<div class="love-card hidden" id="page9">
+
+    <h1>YAYYYYY!! 😭💗</h1>
+
+    <h2>YOU FORGAVE ME!!</h2>
+
+    <p>I LOVE YOU SO MUCH, BABYYY! 💕</p>
+
+    
+
+</div>
+
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
